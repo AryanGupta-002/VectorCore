@@ -1,5 +1,5 @@
 
-# vectorCore
+# VectorCore
 
 **A vector search engine built from scratch.**
 
